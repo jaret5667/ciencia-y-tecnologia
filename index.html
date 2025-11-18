@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galería: Ciencia y Tecnología en la Revolución Industrial</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: linear-gradient(135deg, #d0e8ff, #ffe8d0);
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #333;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .item {
+      display: flex;
+      flex-direction: column;
+    }
+    .gallery img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+    .gallery img:hover {
+      transform: scale(1.03);
+    }
+    .desc-box {
+      padding: 15px;
+      margin-top: 10px;
+      background: #ffffffcc;
+      border-left: 5px solid #4aa3ff;
+      border-radius: 8px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.25);
+      backdrop-filter: blur(4px);
+      font-weight: bold;
+      color: #333;
+      opacity: 0;
+      max-height: 0;
+      overflow: hidden;
+      transition: all 2s ease;
+    }
+  </style>
+</head>
+<body>
+  <h1>Ciencia y Tecnología en la Revolución Industrial</h1>
+
+  <div class="gallery">
+  <div class="item"><img src="vapor.jpg" alt="Máquina de vapor" /></div>                                                  
+    <div class="item"><img src="telar.jpg" alt="Telar mecánico" /></div>
+    <div class="item"><img src="ferrocaril.jpg" alt="Ferrocarril industrial" /></div>
+    <div class="item"><img src="carbon.jpg" alt="Minas de carbón" /></div>
+    <div class="item"><img src="text.jpg" alt="Máquinas textiles" /></div>
+    <div class="item"><img src="coque.jpg" alt="Hornos de coque" /></div>
+    <div class="item"><img src="barcos.jpg" alt="Barcos industriales" /></div>
+    <div class="item"><img src="telegrafo.jpg" alt="Telégrafo" /></div>
+    <div class="item"><img src="normamotora.jpg" alt="Locomotora" /></div>
+    <div class="item"><img src="fundi.jpg" alt="Fundición de hierro" /></div>
+    <div class="item"><img src="mineria.jpg" alt="Minería" /></div>
+    <div class="item"><img src="talleres.jpg" alt="Talleres mecánicos" /></div>
+    <div class="item"><img src="fab.jpg" alt="Fábricas textiles" /></div>
+    <div class="item"><img src="eng.jpg" alt="Energía hidráulica" /></div>
+    <div class="item"><img src="maqu.jpg" alt="Máquinas agrícolas" /></div>
+    <div class="item"><img src="lab-N.jpg" alt="Laboratorios químicos" /></div>
+    <div class="item"><img src="prosc.jpg" alt="Proceso Bessemer" /></div>
+    <div class="item"><img src="cd.jpg" alt="Ciudades industriales" /></div>
+    <div class="item"><img src="cum.jpg" alt="Avances en comunicación" /></div>
+    <div class="item"><img src="transporte.jpg" alt="Transporte industrial" /></div>
+  </div>
+  <script>
+    const descriptions = [
+      'La máquina de vapor de James Watt transformó la energía térmica del carbón en energía mecánica gracias al principio de expansión del vapor a alta presión, permitiendo un rendimiento industrial sin precedentes.',
+      'El telar mecánico utilizó energía hidráulica y posteriormente vapor para automatizar el tejido, integrando principios de transmisión mecánica y reduciendo el trabajo manual.',
+      'El ferrocarril aplicó la conversión de energía química del carbón en movimiento mediante locomotoras a vapor, permitiendo velocidades y cargas antes imposibles.',
+      'Las minas de carbón se volvieron esenciales como fuente de energía primaria; el carbón posee alto contenido de carbono y genera grandes cantidades de calor al oxidarse.',
+      'Las máquinas textiles empleaban sistemas mecánicos de engranes, poleas y ejes, aumentando la capacidad de hilado y tejido mediante automatización.',
+      'Los hornos de coque calentaban carbón para eliminar impurezas y producir coque, un combustible con mayor poder calorífico ideal para altos hornos.',
+      'La navegación industrial incorporó motores de vapor y cascos metálicos, mejorando la flotabilidad, velocidad y capacidad de carga.',
+      'El telégrafo funcionaba enviando impulsos eléctricos por cables, codificados mediante señales como el código Morse, revolucionando la comunicación científica y comercial.',
+      'La locomotora usaba la expansión del vapor para mover pistones conectados a ruedas motrices, creando el primer sistema de transporte terrestre masivo.',
+      'La fundición de hierro utilizaba altos hornos donde mineral, coque y caliza reaccionaban químicamente para separar impurezas y producir hierro líquido.',
+      'La minería aplicaba técnicas de perforación, ventilación y bombeo para extraer recursos minerales esenciales para procesos industriales.',
+      'Los talleres mecánicos desarrollaban piezas de precisión gracias a tornos, fresadoras y metrología básica, base de la ingeniería moderna.',
+      'Las fábricas textiles combinaron vapor, poleas y sistemas de transmisión para producir telas en masa, integrando física mecánica y termodinámica.',
+      'La energía hidráulica aprovechaba la caída del agua para mover ruedas y turbinas, convirtiendo energía potencial en energía mecánica.',
+      'Las máquinas agrícolas aplicaban principios de tracción mecánica para arar, sembrar y cosechar, aumentando la eficiencia del campo.',
+      'Los laboratorios químicos desarrollaron nuevos procesos como colorantes sintéticos y ácidos industriales mediante reacciones controladas.',
+      'El proceso Bessemer insuflaba aire a través del hierro fundido para eliminar impurezas por oxidación, permitiendo producir acero a bajo costo.',
+      'Las ciudades industriales crecieron con sistemas de energía centralizados, transporte mecanizado y fábricas conectadas por redes tecnológicas.',
+      'Los avances en comunicación integraron electricidad, magnetismo y señales codificadas, formando las bases de la ingeniería de telecomunicaciones.',
+      'El transporte industrial combinó mecánica, termodinámica y metalurgia para permitir el movimiento eficiente de mercancías y personas.'
+    ];
+
+    document.querySelectorAll('.gallery img').forEach((img, index) => {
+      img.addEventListener('click', () => {
+        let existing = document.getElementById('desc-' + index);
+        if (existing) {
+          existing.remove();
+        } else {
+          const box = document.createElement('div');
+          box.id = 'desc-' + index;
+          box.className = 'desc-box';
+          box.innerText = descriptions[index];
+          img.insertAdjacentElement('afterend', box);
+          setTimeout(() => {
+            box.style.opacity = '1';
+            box.style.maxHeight = '1200px';
+          }, 30);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
